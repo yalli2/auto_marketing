@@ -31,6 +31,14 @@
       "preheader": "hacer puente, long weekend, 그리고 옥스퍼드가 고른 올해의 단어 slopaganda",
       "file": "newsletters/2026-12-08.html",
       "audience": "all"
+    },
+    {
+      "id": "2026-12-15",
+      "send_date": "2026-12-15",
+      "subject": "스페인어로 복권 1등은 '뚱보'라고 부릅니다",
+      "preheader": "tocar el gordo, hit the jackpot, 그리고 12월 22일 스페인 크리스마스 복권",
+      "file": "newsletters/2026-12-15.html",
+      "audience": "all"
     }
   ]
 }
